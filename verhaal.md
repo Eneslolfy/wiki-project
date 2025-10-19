@@ -7,3 +7,7 @@ Belangrijke gebeurtenissen:
 - De Avengers komen samen om Thanos te stoppen.
 - Spider-Man vecht tegen de schurken van New York.
 - Doctor Strange beschermt de realiteit tegen magische bedreigingen.
+
+## Nieuwe Avonturen
+
+De helden bundelen hun krachten tegen nieuwe dreigingen en ontdekken nieuwe dimensies.
