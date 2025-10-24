@@ -11,9 +11,3 @@ Belangrijke gebeurtenissen:
 ## Nieuwe Avonturen
 
 De helden bundelen hun krachten tegen nieuwe dreigingen en ontdekken nieuwe dimensies.
-HEAD
-(inhoud main)
-
-(inhoud update-verhaal)
-
-update-verhaal
